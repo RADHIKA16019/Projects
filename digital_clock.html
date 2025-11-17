@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Zone</title>
+
+    <style>
+        .center {
+            display:block;
+        }
+
+        body {
+            color:rgb(251, 253, 254);
+            background-color: rgba(16, 16, 16, 0.979);
+            text-align: center;
+        }
+
+        #clock {
+            font-size: 40px;
+        background-color: rgb(252, 200, 10);
+        padding: 30px 50px;
+        margin-top: 30px;
+        border-radius: 160px;
+        width: 128px;
+        margin-left: 520px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav><a href="home.html"><font size=4 color="red">HOME</font></a></nav>
+<br>
+    <div class="center">
+        <div id="banner">
+            <span>
+               <h1><font face="gigi"> Local Time</font></h1>
+            </span>
+        </div>
+        <div id="clock">
+        </div>
+    </div>
+
+
+    
+    <script>
+      const clock = document.getElementById('clock');
+// const clock = document.querySelector('#clock')
+
+setInterval(function () {
+  let date = new Date();
+  // console.log(date.toLocaleTimeString());
+  clock.innerHTML = date.toLocaleTimeString();
+}, 1000);
+
+  
+    </script>
+</body>
+</html>
